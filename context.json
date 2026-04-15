@@ -1,0 +1,136 @@
+{
+  "current_disease": "sarcopenia",
+  "current_target": null,
+  "conversation_history": [
+    {
+      "message": "MASLD\uc5d0\uc11c \ud0c0\uac9f\ud6c4\ubcf4 5\uac1c \ucc3e\uc544\uc918",
+      "task_type": "target_discovery",
+      "entities": {
+        "disease": "masld",
+        "genes": [],
+        "compounds": [],
+        "numerics": {
+          "5": 5
+        }
+      },
+      "results_summary": "<class 'dict'>"
+    },
+    {
+      "message": "MASLD\uc5d0\uc11c \ud0c0\uac9f\ud6c4\ubcf4 5\uac1c \ucc3e\uc544\uc918",
+      "task_type": "target_discovery",
+      "entities": {
+        "disease": "masld",
+        "genes": [],
+        "compounds": [],
+        "numerics": {
+          "5": 5
+        }
+      },
+      "results_summary": "<class 'dict'>"
+    },
+    {
+      "message": "MASLD\uc5d0\uc11c \ud0c0\uac9f\ud6c4\ubcf4 5\uac1c \ucc3e\uc544\uc918",
+      "task_type": "target_discovery",
+      "entities": {
+        "disease": "masld",
+        "genes": [],
+        "compounds": [],
+        "numerics": {
+          "5": 5
+        }
+      },
+      "results_summary": "<class 'dict'>"
+    },
+    {
+      "message": "MASLD\uc5d0\uc11c \ud0c0\uac9f\ud6c4\ubcf4 5\uac1c \ucc3e\uc544\uc918",
+      "task_type": "target_discovery",
+      "entities": {
+        "disease": "masld",
+        "genes": [],
+        "compounds": [],
+        "numerics": {
+          "5": 5
+        }
+      },
+      "results_summary": "<class 'dict'>"
+    },
+    {
+      "message": "Sarcopenia\uc5d0\uc11c \ud0c0\uac9f\ud6c4\ubcf4 3\uac1c",
+      "task_type": "target_discovery",
+      "entities": {
+        "disease": "sarcopenia",
+        "genes": [],
+        "compounds": [],
+        "numerics": {
+          "3": 3
+        }
+      },
+      "results_summary": "<class 'dict'>"
+    },
+    {
+      "message": "MASLD\uc5d0\uc11c \ud0c0\uac9f\ud6c4\ubcf4 5\uac1c \ucc3e\uc544\uc918",
+      "task_type": "target_discovery",
+      "entities": {
+        "disease": "masld",
+        "genes": [],
+        "compounds": [],
+        "numerics": {
+          "5": 5
+        }
+      },
+      "results_summary": "<class 'dict'>"
+    },
+    {
+      "message": "MASLD\uc5d0\uc11c \ud0c0\uac9f\ud6c4\ubcf4 5\uac1c \ucc3e\uc544\uc918",
+      "task_type": "target_discovery",
+      "entities": {
+        "disease": "masld",
+        "genes": [],
+        "compounds": [],
+        "numerics": {
+          "5": 5
+        }
+      },
+      "results_summary": "<class 'dict'>"
+    },
+    {
+      "message": "Sarcopenia\uc5d0\uc11c \ud0c0\uac9f\ud6c4\ubcf4 3\uac1c",
+      "task_type": "target_discovery",
+      "entities": {
+        "disease": "sarcopenia",
+        "genes": [],
+        "compounds": [],
+        "numerics": {
+          "3": 3
+        }
+      },
+      "results_summary": "<class 'dict'>"
+    },
+    {
+      "message": "MASLD\uc5d0\uc11c \ud0c0\uac9f\ud6c4\ubcf4 5\uac1c \ucc3e\uc544\uc918",
+      "task_type": "target_discovery",
+      "entities": {
+        "disease": "masld",
+        "genes": [],
+        "compounds": [],
+        "numerics": {
+          "5": 5
+        }
+      },
+      "results_summary": "<class 'dict'>"
+    },
+    {
+      "message": "Sarcopenia\uc5d0\uc11c \ud0c0\uac9f\ud6c4\ubcf4 3\uac1c",
+      "task_type": "target_discovery",
+      "entities": {
+        "disease": "sarcopenia",
+        "genes": [],
+        "compounds": [],
+        "numerics": {
+          "3": 3
+        }
+      },
+      "results_summary": "<class 'dict'>"
+    }
+  ]
+}
